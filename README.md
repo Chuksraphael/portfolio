@@ -7,9 +7,13 @@ Welcome to my portfolio. I specialize in turning raw data into clear, actionable
 
 ## Skills
 **Power BI**: dashboards, data modeling, report design
+
 **DAX**: measures, calculated columns, time intelligence
+
 **Python**: Pandas, Matplotlib, etc.
+
 **Excel**: pivot tables, formulae, reporting
+
 **Data Visualization**
 
 ## Projects
@@ -21,6 +25,9 @@ Welcome to my portfolio. I specialize in turning raw data into clear, actionable
 
 ## Contact
 **Email**: raphaelobi091@gmail.com
+
 **GitHub**: [chuksraphael](https://github.com/chuksraphael)
+
 **Linkedln**: https://www.linkedin.com/in/emeka-raphael-obi-83511917a/
+
 **Telephone**: +2348032662257
